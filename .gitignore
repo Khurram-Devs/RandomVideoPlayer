@@ -1,0 +1,11 @@
+bin/
+obj/
+*.user
+*.suo
+*.pdb
+*.exe
+*.dll
+*.nupkg
+*.cache
+*.log
+*.vs/
